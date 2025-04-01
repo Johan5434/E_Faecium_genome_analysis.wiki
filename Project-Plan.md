@@ -34,42 +34,42 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 28/5   | 4 h  | Presentation               |
 | 30/6   | 4 h  | Project presentations      |
 
-# Data Management Plan and Directory Structure
-## Type of Sample
+## 4. Data Management Plan and Directory Structure
+# Type of Samples
 
-The genomic data originates from the clinical isolate E745 of vancomycin‐resistant *Enterococcus faecium*, obtained from a rectal swab during routine surveillance. The RNA-seq data was generated from cultures grown in rich medium (BHI) and in heat-inactivated human serum, enabling a comparison of gene expression under these two conditions. For detailed sample descriptions, please refer to the metadata.
+The genomic data originates from the clinical isolate E745 of vancomycin‐resistant *Enterococcus faecium*, obtained from a rectal swab during routine surveillance. The RNA-seq data was generated from cultures grown in rich medium (BHI) and in heat-inactivated human serum, enabling a comparison of gene expression under these two conditions.
 
-## Type of Data
+# Types of Data
 
-The project data is divided into two main categories: genomic data and transcriptomic data.
+The project data is divided between genomic data and transcriptomic data.
 
 **Genomic Data:**  
-This includes whole-genome sequencing (WGS) data obtained from three sequencing platforms: PacBio (long reads), Nanopore (long reads), and Illumina (short reads). The PacBio data is provided in native subreads format, while the Illumina data is in FASTQ format.
+This includes whole-genome sequencing (WGS) data obtained from three sequencing platforms: PacBio long reads, Nanopore long reads, and Illumina short reads. The PacBio data is provided in native subreads format, while the Illumina data is in FASTQ format.
 
 **Transcriptomic Data:**  
 RNA-seq data was generated from *E. faecium* cultures grown under two different conditions (rich medium and human serum) using Illumina technology. These files are in FASTQ format and will be used for differential gene expression analysis.
 
 The total volume of raw data is expected to increase as additional analyses (such as Tn-seq) contribute new files throughout the project workflow.
 
-## Data Management
+# Data Management
 
-This section outlines the strategy for data storage and organization. All code and data are kept in separate directories, and the code is version-controlled via GitHub. File naming follows a consistent and descriptive format:
+This section outlines the strategy for data storage and organization. All code and data are kept in separate directories, and the code is version-controlled via GitHub. File follows the following format: 
 
 **Code Files:**  
 Scripts should be named following the pattern: `order_operation_description.sh`. For instance, a preprocessing script might be named `01_preprocessing_trimming.sh`, where "01" indicates the first step, "preprocessing" is the operation type, and "trimming" describes the task.
 
 **Data Files:**  
 Data files are named as follows: `YYYYMMDD_SRRxxxx_datatype_seqtype_source.extension`. For example, a trimmed Illumina read file could be named `20240323_SRR6058604_trimmed_WGS_illumina.fastq.gz`, where:
-- **YYYYMMDD** represents the date of processing,
-- **SRRxxxx** is the unique sample identifier,
-- **datatype** specifies the processing state (e.g., raw, trimmed),
-- **seqtype** indicates the type of sequencing data (e.g., WGS for whole-genome sequencing),
-- **source** specifies the platform (e.g., illumina).
+* **YYYYMMDD** represents the date of processing.
+* **SRRxxxx** is the unique sample identifier.
+* **datatype** specifies the processing state.
+* **seqtype** indicates the type of sequencing data.
+* **source** specifies the platform.
 
 Raw data files are preserved in their original form and accessed through symbolic links to ensure traceability and reproducibility.
 
 
-## Directory Structure
+## 5. Directory Structure
 
 .
 ├── analyses  
@@ -102,7 +102,7 @@ Raw data files are preserved in their original form and accessed through symboli
 ├── folders_structure.txt  
 └── README.md
 
-## 4. Softwares
+## 6. Softwares
 * **GitHub** For version control and documentation of project development.
 * **FastQC** To quickly check the quality of raw sequence data before further analysis.
 * **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
