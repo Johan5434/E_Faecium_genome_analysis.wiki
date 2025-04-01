@@ -14,6 +14,8 @@ The goal of the project is to replicate the study performed by Zhang et al. (201
 
 In this study, Zhang et al. investigate the genetic mechanisms that enable **Enterococcus faecium**, a gut commensal and emerging multidrug-resistant pathogen, to survive and proliferate in human blood. The authors performed a genome assembly using a combination of PacBio, Illumina, and Nanopore sequencing technologies and applied **RNA-seq** to compare gene expression profiles between growth in rich medium and human serum. Additionally, **Tn-seq** was employed to identify genes essential for fitness in serum, revealing that pathways involved in nucleotide biosynthesis and carbohydrate uptake play crucial roles in the pathogen's survival. The study provides insights into the molecular determinants of **E. faecium** virulence and suggests potential targets for novel antimicrobial strategies.
 
+## 3. Overview of work sessions 
+
 | Date   | Time | Activity                    |
 |--------|------|-----------------------------|
 | 28/3   | 4 h  | Compulsory Seminar         |
