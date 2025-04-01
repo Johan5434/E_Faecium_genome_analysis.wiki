@@ -19,19 +19,18 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | Date   | Time | Activity                    |
 |--------|------|-----------------------------|
 | 28/3   | 4 h  | Compulsory Seminar         |
-| 31/3   | 4 h  | Compulsory GitHub          |
-| 01/4   | 4 h  | Project plan               |
+| 01/4   | 4 h  | Compulsory GitHub          |
+| 03/4   | 4 h  | Project plan               |
 | 07/4   | 4 h  | Genome assembly            |
-| 14/4   | 4 h  | Compulsory DNA mapping     |
-| 21/4   | 4 h  | Polishing (paper II)       |
-| 29/4   | 4 h  | Compulsory Binning         |
+| 10/4   | 4 h  | Genome assembly            |
+| 25/4   | 4 h  | Compulsory annotation      |
 | 05/5   | 4 h  | Annotation                 |
-| 12/5   | 4 h  | Comparative genomics / RNA trimming |
-| 19/5   | 4 h  | Compulsory RNA mapping     |
-| 26/5   | 4 h  | Comparative DE analysis    |
-| 02/6   | 4 h  | Compulsory Phylogeny       |
-| 09/6   | 4 h  | Read counting              |
-| 16/6   | 4 h  | Wiki                       |
-| 23/6   | 4 h  | Wiki                       |
+| 28/4   | 4 h  | Comparative genomics       |
+| 02/5   | 4 h  | RNA-trimming               |
+| 14/5   | 4 h  | Read counting              |
+| 15/5   | 4 h  | Read counting              |
+| 20/5   | 4 h  | DE analysis                |
+| 23/5   | 4 h  | Wiki                       |
+| 28/5   | 4 h  | Presentation               |
 | 30/6   | 4 h  | Project presentations      |
 
