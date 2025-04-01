@@ -34,7 +34,44 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 28/5   | 4 h  | Presentation               |
 | 30/6   | 4 h  | Project presentations      |
 
-## Softwares
+# Data Management Plan and Directory Structure
+
+This is an example of how to organize your project data and metadata for reproducible analyses. The directory structure separates code, data, and documentation, and follows clear naming conventions.
+
+## Directory Structure
+
+.
+├── analyses  
+│   ├── 01_preprocessing  
+│   ├── 02_genome_assembly  
+│   └── 03_structural_annotation  
+├── code  
+│   ├── preprocessing_scripts  
+│   ├── assembly_scripts  
+│   ├── annotation_scripts  
+│   ├── differential_expression_scripts  
+│   └── various_other_scripts  
+├── data  
+│   ├── metadata  
+│   │   └── sample_information.csv  
+│   ├── raw_data  
+│   │   ├── Illumina  
+│   │   │   ├── 20240323_SRRXXXX_WGS_illumina.fastq.gz  
+│   │   │   └── ...  
+│   │   ├── Nanopore  
+│   │   │   └── E745_all.fasta.gz  
+│   │   └── PacBio  
+│   │       └── m131023_233432_...subreads.fastq.gz  
+│   └── preprocessed_data  
+│       ├── trimmed_data  
+│       │   └── 20240323_SRRXXXX_trimmed_WGS_illumina.fastq.gz  
+│       └── quality_checked  
+├── documents  
+│   └── project_plan.md  
+├── folders_structure.txt  
+└── README.md
+
+## 4. Softwares
 * **GitHub** For version control and documentation of project development.
 * **FastQC** To quickly check the quality of raw sequence data before further analysis.
 * **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
