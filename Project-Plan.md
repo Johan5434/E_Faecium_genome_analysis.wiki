@@ -6,7 +6,7 @@
 | 4. Softwares     |
 
 ## 1. Goal of the project 
-The goal of the project is to replicate the study performed by Zhang et al. (2017)  in their research on vancomycin-resistant Enterococcus faecium using RNA-seq and Tn-seq. 
+The goal of the project is to replicate the study performed by Zhang et al. (2017)  in their research on vancomycin-resistant Enterococcus faecium using RNA-seq and Tn-seq and evaluate any potential flaws with either this projects method or the authors conclusion. This will done by performing a genome assembly with PacBio reads, evaluate the assembly, conduct structural and functional annotation, compare synteny with a closely related genome, preprocess and quality-check the reads, align RNA‑seq data against the assembled genome, and analyze differential expression between growth in rich medium and heat-inactivated serum. Additional goals include assembling with Illumina and Nanopore reads, further assembly evaluations, plasmid identification, SNP calling, assessing antibiotic resistance, and identifying essential genes for growth in human serum via Tn‑seq data. Finally, 
 
 
 ## 2. Article summary 
