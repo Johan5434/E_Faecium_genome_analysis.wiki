@@ -3,7 +3,7 @@
 | 1. Goals of the project     |
 | 2. Article summary          |
 | 3. Overview of work sessions|
-| 4. Work session details     |
+| 4. Softwares     |
 
 ## 1. Goal of the project 
 The goal of the project is to replicate the study performed by Zhang et al. (2017)  in their research on vancomycin-resistant Enterococcus faecium using RNA-seq and Tn-seq. 
@@ -23,7 +23,7 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 03/4   | 4 h  | Project plan               |
 | 07/4   | 4 h  | Genome assembly            |
 | 10/4   | 4 h  | Genome assembly            |
-| 25/4   | 4 h  | Compulsory annotation      |
+| 25/4   | 4 h  | Annotation                 |
 | 05/5   | 4 h  | Annotation                 |
 | 28/4   | 4 h  | Comparative genomics       |
 | 02/5   | 4 h  | RNA-trimming               |
@@ -33,4 +33,16 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 23/5   | 4 h  | Wiki                       |
 | 28/5   | 4 h  | Presentation               |
 | 30/6   | 4 h  | Project presentations      |
+
+## Softwares
+* **GitHub** For version control and documentation of project development.
+* **FastQC** To quickly check the quality of raw sequence data before further analysis.
+* **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
+* **Flye** For de novo assembly of genome data from long-read technologies (PacBio/Nanopore). 
+* **Prokka**  For rapid and automated genome annotation.
+* **FeatureCounts** To count reads per gene from mapped RNA sequences.
+* **DESeq2** To perform differential expression analysis and identify significant changes in gene expression.
+
+
+
 
