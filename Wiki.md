@@ -1,14 +1,17 @@
 date / stuff done / comments 
 
-1-04 
-2-04 
-3-04 
-1-04 
-2-04 
-3-04 
-1-04 
-2-04 
-3-04 
-1-04 
-2-04 
-3-04 
+1 april 
+2 april 
+3 april 
+4 april 
+5 april 
+6 april 
+7 april 
+8 april 
+9 april 
+10 april 
+11 april 
+12 april 
+13 april 
+14 april 
+15 april 
