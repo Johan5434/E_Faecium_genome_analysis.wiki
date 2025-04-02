@@ -35,11 +35,11 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 30/6   | 4 h  | Project presentations      |
 
 ## 4. Data Management Plan and Directory Structure
-# Type of Samples
+### Type of Samples
 
 The genomic data originates from the clinical isolate E745 of vancomycin‐resistant *Enterococcus faecium*, obtained from a rectal swab during routine surveillance. The RNA-seq data was generated from cultures grown in rich medium (BHI) and in heat-inactivated human serum, enabling a comparison of gene expression under these two conditions.
 
-# Types of Data
+### Types of Data
 
 The project data is divided between genomic data and transcriptomic data.
 
@@ -51,7 +51,7 @@ RNA-seq data was generated from *E. faecium* cultures grown under two different 
 
 The total volume of raw data is expected to increase as additional analyses (such as Tn-seq) contribute new files throughout the project workflow.
 
-# Data Management
+### Data Management
 
 This section outlines the strategy for data storage and organization. All code and data are kept in separate directories, and the code is version-controlled via GitHub. File follows the following format: 
 
