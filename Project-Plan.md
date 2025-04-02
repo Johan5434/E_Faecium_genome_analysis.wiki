@@ -68,8 +68,9 @@ Data files are named as follows: `YYYYMMDD_SRRxxxx_datatype_seqtype_source.exten
 
 Raw data files are preserved in their original form and accessed through symbolic links to ensure traceability and reproducibility.
 
-
-## 5. Directory Structure
+## Handling metadata 
+Handling of metadata was done by converting downloading and converting the original TSV file, use python to convert to CSV format, then automatically categorising each entry using a Python script. The metadata was divided based on experimental conditions: entries containing “Tn‑Seq” in the submitted_ftp field were split into two groups according to whether “BHI” or “Serum” was present, while entries without “Tn‑Seq” were assumed to be RNA‑seq data. Among the RNA‑seq entries, those named of tRNA were separated from the others. This approach ensured that the 25 experiments were systematically organised into distinct biological categories. 
+## Directory Structure
 
 .
 ├── analyses  
@@ -102,7 +103,7 @@ Raw data files are preserved in their original form and accessed through symboli
 ├── folders_structure.txt  
 └── README.md
 
-## 6. Softwares
+## 5. Softwares
 * **GitHub** For version control and documentation of project development.
 * **FastQC** To quickly check the quality of raw sequence data before further analysis.
 * **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
