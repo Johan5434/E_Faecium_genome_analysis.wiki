@@ -20,8 +20,8 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 |--------|------|-----------------------------|
 | 28/3   | 4 h  | Compulsory Seminar         |
 | 01/4   | 4 h  | Compulsory GitHub          |
-| 03/4   |    | Project plan               |
-| 07/4   | 4 h  | Genome assembly            |
+| 03/4   |    | Project plan                 |
+| 07/4   | 4 h  | Genome assembly (Pacbio)   |
 | 10/4   | 4 h  | Genome assembly            |
 | 25/4   | 4 h  | Annotation                 |
 | 05/5   | 4 h  | Annotation                 |
