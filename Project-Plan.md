@@ -6,13 +6,13 @@
 | 4. Softwares     |
 
 ## 1. Goal of the project 
-The goal of the project is to replicate the study performed by Zhang et al. (2017)  in their research on vancomycin-resistant Enterococcus faecium using RNA-seq and Tn-seq and evaluate any potential flaws with either this projects method or the authors conclusion. This will done by performing a genome assembly with PacBio reads, evaluate the assembly, conduct structural and functional annotation, compare synteny with a closely related genome, preprocess and quality-check the reads, align RNA‑seq data against the assembled genome, and analyze differential expression between growth in rich medium and heat-inactivated serum. Additional goals include assembling with Illumina and Nanopore reads, further assembly evaluations, plasmid identification, SNP calling, assessing antibiotic resistance, and identifying essential genes for growth in human serum via Tn‑seq data. Finally, 
+The goal of the project is to replicate the study performed by Zhang et al. (2017)  in their research on vancomycin-resistant Enterococcus faecium using RNA-seq and Tn-seq and evaluate any potential flaws with either this projects method or the authors conclusion. This will done by performing a genome assembly with PacBio reads, evaluate the assembly, conduct structural and functional annotation, compare synteny with a closely related genome, preprocess and quality-check the reads, align RNA‑seq data against the assembled genome, and analyze differential expression between growth in rich medium and heat-inactivated serum. Additional goals include assembling with Illumina and Nanopore reads, further assembly evaluations, plasmid identification, SNP calling, assessing antibiotic resistance, and identifying essential genes for growth in human serum via Tn‑seq data.
 
 
 ## 2. Article summary 
 **Paper I: RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum**
 
-In this study, Zhang et al. investigate the genetic mechanisms that enable **Enterococcus faecium**, a gut commensal and emerging multidrug-resistant pathogen, to survive and proliferate in human blood. The authors performed a genome assembly using a combination of PacBio, Illumina, and Nanopore sequencing technologies and applied **RNA-seq** to compare gene expression profiles between growth in rich medium and human serum. Additionally, **Tn-seq** was employed to identify genes essential for fitness in serum, revealing that pathways involved in nucleotide biosynthesis and carbohydrate uptake play crucial roles in the pathogen's survival. The study provides insights into the molecular determinants of **E. faecium** virulence and suggests potential targets for novel antimicrobial strategies.
+In this study, Zhang et al. investigate the genetic mechanisms that enable **Enterococcus faecium** which is a gut commensal and that is an emerging multidrug-resistant pathogen, to survive and proliferate in human blood. The authors performed a genome assembly using a combination of PacBio, Illumina, and Nanopore sequencing technologies and applied **RNA-seq** to compare gene expression profiles between growth in rich medium and human serum. Additionally, **Tn-seq** was employed to identify genes essential for fitness in serum and that reveals pathways involved in nucleotide biosynthesis and carbohydrate that uptake play crucial roles in its survival. The study provides knowledge of the mechanisms of **E. faecium** survivability in human gut biome which suggests potential targets for new antimicrobial strategies.
 
 ## 3. Overview of work sessions 
 
@@ -20,7 +20,7 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 |--------|------|-----------------------------|
 | 28/3   | 4 h  | Compulsory Seminar         |
 | 01/4   | 4 h  | Compulsory GitHub          |
-| 03/4   | 4 h  | Project plan               |
+| 03/4   |    | Project plan               |
 | 07/4   | 4 h  | Genome assembly            |
 | 10/4   | 4 h  | Genome assembly            |
 | 25/4   | 4 h  | Annotation                 |
