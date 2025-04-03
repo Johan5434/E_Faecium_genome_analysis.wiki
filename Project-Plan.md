@@ -107,7 +107,8 @@ Handling of metadata was done by converting downloading and converting the origi
 * **GitHub** For version control and documentation of project development.
 * **FastQC** To quickly check the quality of raw sequence data before further analysis.
 * **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
-* **Flye** For de novo assembly of genome data from long-read technologies (PacBio/Nanopore). 
+* **Canu** For de novo assembly of genome data from long-read technologies Pacbio. 
+* **Spades** For extra analysis for with Illumina/Nanopore. 
 * **Prokka**  For rapid and automated genome annotation.
 * **FeatureCounts** To count reads per gene from mapped RNA sequences.
 * **DESeq2** To perform differential expression analysis and identify significant changes in gene expression.
