@@ -110,9 +110,13 @@ Handling of metadata was done by converting downloading and converting the origi
 * **Trimmomatic** To trim adapter sequences and low-quality bases from RNA sequences. 
 * **Canu** For de novo assembly of genome data from long-read technologies Pacbio. 
 * **Spades** For extra analysis for with Illumina/Nanopore. 
+* **BWA** For RNA mapping and to map the reads to the assembled genome. 
+* **Quast** For assembly evaluation. 
 * **Prokka**  For rapid and automated genome annotation.
 * **FeatureCounts** To count reads per gene from mapped RNA sequences.
 * **DESeq2** To perform differential expression analysis and identify significant changes in gene expression.
+* **Samtools** To sort and index the alignment. 
+
 
 
 
