@@ -25,6 +25,7 @@ In this study, Zhang et al. investigate the genetic mechanisms that enable **Ent
 | 10/4   | 4 h  | Genome assembly            |
 | 25/4   | 4 h  | Annotation                 |
 | 05/5   | 4 h  | Annotation                 |
+| 09/5   | 4 h  | RNA mapping                |
 | 28/4   | 4 h  | Comparative genomics       |
 | 02/5   | 4 h  | RNA-trimming               |
 | 14/5   | 4 h  | Read counting              |
