@@ -115,7 +115,8 @@ Handling of metadata was done by converting downloading and converting the origi
 * **Prokka**  For rapid and automated genome annotation.
 * **FeatureCounts** To count reads per gene from mapped RNA sequences.
 * **DESeq2** To perform differential expression analysis and identify significant changes in gene expression.
-* **Samtools** To sort and index the alignment. 
+* **Samtools** To sort and index the alignment.
+* **Artemis comparison tool (ACT)** For visualisation between DNA sequences obtained from BLAST.   
 
 
 
